@@ -1,0 +1,822 @@
+[2025-07-30 14:39:11] [INFO] Silent mode set to OFF
+[2025-07-30 14:39:11] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-07-30 14:39:12] [INFO] edge-tts error: Cannot connect to host speech.platform.bing.com:443 ssl:<ssl.SSLContext object at 0x00000200AD9B08D0> [getaddrinfo failed]
+[2025-07-30 14:39:19] [INFO] Direct speaking: Speech recognition error.
+[2025-07-30 14:39:19] [INFO] edge-tts error: Cannot connect to host speech.platform.bing.com:443 ssl:<ssl.SSLContext object at 0x00000200AD9B2ED0> [getaddrinfo failed]
+[2025-07-30 14:39:19] [INFO] Background listening error: recognition connection failed: [Errno 11001] getaddrinfo failed
+[2025-07-30 14:39:22] [INFO] Direct speaking: Speech recognition error.
+[2025-07-30 14:39:23] [INFO] edge-tts error: Cannot connect to host speech.platform.bing.com:443 ssl:<ssl.SSLContext object at 0x00000200AD9B34D0> [getaddrinfo failed]
+[2025-07-30 14:39:23] [INFO] Background listening error: recognition connection failed: [Errno 11001] getaddrinfo failed
+[2025-07-30 14:39:29] [INFO] Direct speaking: Speech recognition error.
+[2025-07-30 14:39:29] [INFO] edge-tts error: Cannot connect to host speech.platform.bing.com:443 ssl:<ssl.SSLContext object at 0x00000200AF2440D0> [getaddrinfo failed]
+[2025-07-30 14:39:29] [INFO] Background listening error: recognition connection failed: [Errno 11001] getaddrinfo failed
+[2025-07-30 14:39:32] [INFO] User typed command: open notepad
+[2025-07-30 14:39:32] [INFO] Direct speaking: You typed: open notepad. Executing now.
+[2025-07-30 14:39:32] [INFO] edge-tts error: Cannot connect to host speech.platform.bing.com:443 ssl:<ssl.SSLContext object at 0x00000200AF244350> [getaddrinfo failed]
+[2025-07-30 14:39:32] [INFO] Heard: open notepad
+[2025-07-30 14:39:32] [INFO] Direct speaking: Opened notepad.
+[2025-07-30 14:39:33] [INFO] Direct speaking: Speech recognition error.
+[2025-07-30 14:39:33] [INFO] edge-tts error: Cannot connect to host speech.platform.bing.com:443 ssl:<ssl.SSLContext object at 0x00000200AF244250> [getaddrinfo failed]
+[2025-07-30 14:39:33] [INFO] edge-tts error: Cannot connect to host speech.platform.bing.com:443 ssl:<ssl.SSLContext object at 0x00000200AF2448D0> [getaddrinfo failed]
+[2025-07-30 14:39:33] [INFO] Background listening error: recognition connection failed: [Errno 11001] getaddrinfo failed
+[2025-07-30 14:41:31] [INFO] Silent mode set to OFF
+[2025-07-30 14:41:31] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-07-30 14:41:32] [INFO] edge-tts error: Cannot connect to host speech.platform.bing.com:443 ssl:<ssl.SSLContext object at 0x000001E77B40C6D0> [getaddrinfo failed]
+[2025-07-30 14:41:34] [INFO] Direct speaking: Speech recognition error.
+[2025-07-30 14:41:35] [INFO] edge-tts error: Cannot connect to host speech.platform.bing.com:443 ssl:<ssl.SSLContext object at 0x000001E77B40EE50> [getaddrinfo failed]
+[2025-07-30 14:41:35] [INFO] Background listening error: recognition connection failed: [Errno 11001] getaddrinfo failed
+[2025-07-30 14:41:47] [INFO] Heard: input box
+[2025-07-30 14:41:47] [INFO] Direct speaking: I am here.
+[2025-07-30 14:41:51] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp3ui54xhe.mp3'
+[2025-07-30 14:42:12] [INFO] Heard: super box
+[2025-07-30 14:42:12] [INFO] Direct speaking: Sorry, I didn't understand. Say help to know what you can do.
+[2025-07-30 14:43:34] [INFO] Silent mode set to OFF
+[2025-07-30 14:43:34] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-07-30 14:43:38] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpokwq834l.mp3'
+[2025-07-30 14:43:46] [INFO] Heard: xxx
+[2025-07-30 14:43:46] [INFO] Direct speaking: I am here.
+[2025-07-30 14:43:51] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp6xmmhwin.mp3'
+[2025-07-30 14:44:07] [INFO] Heard: lenovo
+[2025-07-30 14:44:07] [INFO] Direct speaking: I am here.
+[2025-07-30 14:44:12] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpxe9x6glm.mp3'
+[2025-07-30 15:06:55] [INFO] Silent mode set to OFF
+[2025-07-30 15:06:55] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-07-30 15:07:19] [INFO] Silent mode set to OFF
+[2025-07-30 15:07:19] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-07-30 15:07:24] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpyb4vdwod.mp3'
+[2025-07-30 15:07:44] [INFO] Heard: input box
+[2025-07-30 15:09:44] [INFO] Silent mode set to OFF
+[2025-07-30 15:09:44] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-07-30 15:09:48] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpy4naugjd.mp3'
+[2025-07-30 15:09:59] [INFO] Heard: input
+[2025-07-30 15:09:59] [INFO] Direct speaking: I am here.
+[2025-07-30 15:10:03] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpnsbx7ynm.mp3'
+[2025-07-30 15:10:11] [INFO] Heard: remind me
+[2025-07-30 15:10:11] [INFO] Direct speaking: What should I remind you?
+[2025-07-30 15:10:25] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpleouyfu7.mp3'
+[2025-07-30 15:10:25] [INFO] Direct speaking: When? For example, say '15:30' for 3:30 PM.
+[2025-07-30 15:10:33] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmprl72f8j7.mp3'
+[2025-07-30 15:10:33] [INFO] Direct speaking: Reminder not set properly.
+[2025-07-30 15:10:39] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp79stdzb5.mp3'
+[2025-07-30 15:10:39] [INFO] Heard: anything
+[2025-07-30 15:10:39] [INFO] Direct speaking: Sorry, I didn't understand. Say help to know what you can do.
+[2025-07-30 15:10:47] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpzizk6n4z.mp3'
+[2025-07-30 15:11:06] [INFO] Heard: remind me
+[2025-07-30 15:11:06] [INFO] Direct speaking: What should I remind you?
+[2025-07-30 15:11:11] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpdw7nyz1n.mp3'
+[2025-07-30 15:11:11] [INFO] Direct speaking: When? For example, say '15:30' for 3:30 PM.
+[2025-07-30 15:11:19] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmptaqe2qlp.mp3'
+[2025-07-30 15:11:19] [INFO] Direct speaking: Reminder not set properly.
+[2025-07-30 15:11:24] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmppu6_csiw.mp3'
+[2025-07-30 15:13:42] [INFO] Silent mode set to OFF
+[2025-07-30 15:13:42] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-07-30 15:13:47] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpywib6tb3.mp3'
+[2025-07-30 15:14:12] [INFO] User typed command: remind me
+[2025-07-30 15:14:12] [INFO] Heard: remind me
+[2025-07-30 15:14:12] [INFO] Direct speaking: What should I remind you?
+[2025-07-30 15:14:16] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpam_xd0wv.mp3'
+[2025-07-30 15:14:16] [INFO] Direct speaking: I'm listening...
+[2025-07-30 15:14:20] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp0_2kn2yb.mp3'
+[2025-07-30 15:14:20] [INFO] Listening from microphone...
+[2025-07-30 15:14:25] [INFO] Heard: anything
+[2025-07-30 15:14:25] [INFO] Direct speaking: When? For example, say '15:30' for 3:30 PM.
+[2025-07-30 15:14:34] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpejcnv47q.mp3'
+[2025-07-30 15:14:34] [INFO] Direct speaking: I'm listening...
+[2025-07-30 15:14:38] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmphh88c3bo.mp3'
+[2025-07-30 15:14:38] [INFO] Listening from microphone...
+[2025-07-30 15:14:43] [INFO] Heard: 1530
+[2025-07-30 15:14:43] [INFO] Direct speaking: Reminder set for 1530: anything
+[2025-07-30 15:14:50] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp90cmri1f.mp3'
+[2025-07-30 15:14:50] [INFO] Added reminder: 'anything' at 1530
+[2025-07-30 15:14:50] [INFO] Direct speaking: Reminder added.
+[2025-07-30 15:14:54] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpk3dy8tpd.mp3'
+[2025-07-30 15:14:54] [INFO] Heard: anything
+[2025-07-30 15:14:54] [INFO] Direct speaking: Sorry, I didn't understand. Say help to know what you can do.
+[2025-07-30 15:15:03] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpqg8mj7in.mp3'
+[2025-07-30 15:15:18] [INFO] Heard: reminder
+[2025-07-30 15:15:18] [INFO] Direct speaking: Sorry, I didn't understand. Say help to know what you can do.
+[2025-07-30 15:15:27] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp20iqfb3n.mp3'
+[2025-07-30 15:15:32] [INFO] Heard: remind me
+[2025-07-30 15:15:32] [INFO] Direct speaking: What should I remind you?
+[2025-07-30 15:15:37] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmprwklidpb.mp3'
+[2025-07-30 15:15:38] [INFO] Direct speaking: I'm listening...
+[2025-07-30 15:15:42] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpy10w73d4.mp3'
+[2025-07-30 15:15:42] [INFO] Listening from microphone...
+[2025-07-30 15:15:49] [INFO] Heard: anything
+[2025-07-30 15:15:49] [INFO] Direct speaking: When? For example, say '15:30' for 3:30 PM.
+[2025-07-30 15:15:58] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp4e4d02i5.mp3'
+[2025-07-30 15:15:58] [INFO] Direct speaking: I'm listening...
+[2025-07-30 15:16:02] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpi3uconq7.mp3'
+[2025-07-30 15:16:02] [INFO] Listening from microphone...
+[2025-07-30 15:16:07] [INFO] Heard: 1517
+[2025-07-30 15:16:07] [INFO] Direct speaking: Reminder set for 1517: anything
+[2025-07-30 15:16:14] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpcjy11_3k.mp3'
+[2025-07-30 15:16:14] [INFO] Added reminder: 'anything' at 1517
+[2025-07-30 15:16:14] [INFO] Direct speaking: Reminder added.
+[2025-07-30 15:16:19] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpymd79z1s.mp3'
+[2025-07-30 15:16:19] [INFO] Heard: anything
+[2025-07-30 15:16:19] [INFO] Direct speaking: Sorry, I didn't understand. Say help to know what you can do.
+[2025-07-30 15:16:26] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpxybzzueq.mp3'
+[2025-07-30 15:17:46] [INFO] Heard: any reminder
+[2025-07-30 15:17:46] [INFO] Direct speaking: Sorry, I didn't understand. Say help to know what you can do.
+[2025-07-30 15:17:54] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpa5w7n11a.mp3'
+[2025-07-30 15:18:08] [INFO] Heard: dictate note
+[2025-07-30 15:18:08] [INFO] Direct speaking: Start dictating now.
+[2025-07-30 15:18:13] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpfufepihr.mp3'
+[2025-07-30 15:18:13] [INFO] Direct speaking: I'm listening...
+[2025-07-30 15:18:17] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpu3wj_mzf.mp3'
+[2025-07-30 15:18:17] [INFO] Listening from microphone...
+[2025-07-30 15:18:20] [INFO] Heard: there was
+[2025-07-30 15:18:20] [INFO] Note saved to: C:\Users\imwyn\note_20250730151820.txt with content: there was
+[2025-07-30 15:18:20] [INFO] Direct speaking: Note saved.
+[2025-07-30 15:18:24] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpr5vt0fhp.mp3'
+[2025-07-30 15:18:24] [INFO] Heard: there was a king
+[2025-07-30 15:18:24] [INFO] Direct speaking: Sorry, I didn't understand. Say help to know what you can do.
+[2025-07-30 15:18:33] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpem8xpwig.mp3'
+[2025-07-30 15:18:52] [INFO] Heard: bye-bye
+[2025-07-30 15:18:52] [INFO] Direct speaking: Goodbye!
+[2025-07-30 15:18:56] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpyhd2za6g.mp3'
+[2025-07-30 15:35:45] [INFO] Silent mode set to OFF
+[2025-07-30 15:35:46] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-07-30 15:35:50] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpeb5goou5.mp3'
+[2025-07-30 15:36:00] [INFO] Heard: open notepad
+[2025-07-30 15:36:01] [INFO] Direct speaking: Opened notepad.
+[2025-07-30 15:36:05] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp57est1vp.mp3'
+[2025-07-30 15:38:14] [INFO] Heard: open university
+[2025-07-30 15:38:14] [INFO] Direct speaking: Could not open university.
+[2025-07-30 15:38:19] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp34mld8aw.mp3'
+[2025-07-30 15:38:45] [INFO] Heard: open note
+[2025-07-30 15:38:45] [INFO] Direct speaking: Could not open note.
+[2025-07-30 15:38:50] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpz0ya2m07.mp3'
+[2025-07-30 15:39:03] [INFO] Heard: open notepad
+[2025-07-30 15:39:03] [INFO] Direct speaking: Opened notepad.
+[2025-07-30 15:39:07] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmptom_8snm.mp3'
+[2025-07-30 15:40:02] [INFO] Heard: garmi lag rahi hai
+[2025-07-30 15:40:02] [INFO] Direct speaking: Sorry, I didn't understand. Say help to know what you can do.
+[2025-07-30 15:40:10] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp6dqafwij.mp3'
+[2025-07-30 15:40:10] [INFO] Heard: tu chalegi ya nahin chalegi
+[2025-07-30 15:40:10] [INFO] Direct speaking: Sorry, I didn't understand. Say help to know what you can do.
+[2025-07-30 15:40:18] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpdm1h0xda.mp3'
+[2025-07-30 15:40:32] [INFO] Heard: what is on my screen
+[2025-07-30 15:40:32] [INFO] Direct speaking: Sorry, I didn't understand. Say help to know what you can do.
+[2025-07-30 15:40:40] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpqf_w0iw8.mp3'
+[2025-07-30 15:41:06] [INFO] Heard: input box
+[2025-07-30 15:41:06] [INFO] Direct speaking: I am here.
+[2025-07-30 15:41:10] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp3m20x6n9.mp3'
+[2025-07-30 15:41:43] [INFO] User typed command: open notepad
+[2025-07-30 15:41:43] [INFO] Heard: open notepad
+[2025-07-30 15:41:43] [INFO] Direct speaking: Opened notepad.
+[2025-07-30 15:41:47] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp8bn76u4u.mp3'
+[2025-07-30 15:42:04] [INFO] Heard: bye-bye
+[2025-07-30 15:42:04] [INFO] Direct speaking: Goodbye! Have a productive day!.
+[2025-07-30 15:42:10] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpkqdyyfer.mp3'
+[2025-07-30 15:45:17] [INFO] Silent mode set to OFF
+[2025-07-30 15:45:17] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-07-30 15:45:21] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpqh5ts8do.mp3'
+[2025-07-30 15:45:36] [INFO] Silent mode set to OFF
+[2025-07-30 15:45:36] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-07-30 15:45:40] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpk58vko8j.mp3'
+[2025-07-30 15:45:53] [INFO] Heard: open whatsapp
+[2025-07-30 15:45:53] [INFO] Direct speaking: Could not open whatsapp.
+[2025-07-30 15:45:58] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpi9fnjq48.mp3'
+[2025-07-30 15:46:02] [INFO] Heard: open chrome
+[2025-07-30 15:46:02] [INFO] Direct speaking: Could not open chrome.
+[2025-07-30 15:46:07] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp377kgd40.mp3'
+[2025-07-30 15:46:21] [INFO] Heard: open paint
+[2025-07-30 15:46:21] [INFO] Direct speaking: Could not open paint.
+[2025-07-30 15:46:26] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpwz2cj35a.mp3'
+[2025-07-30 15:46:34] [INFO] Heard: file explore
+[2025-07-30 15:46:34] [INFO] Direct speaking: Sorry, I didn't understand. Say help to know what you can do.
+[2025-07-30 15:46:42] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmppwp4t4x6.mp3'
+[2025-07-30 15:46:43] [INFO] Heard: open calculator
+[2025-07-30 15:46:43] [INFO] Direct speaking: Could not open calculator.
+[2025-07-30 15:46:48] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp1t580se8.mp3'
+[2025-07-30 15:46:53] [INFO] Heard: open notepad
+[2025-07-30 15:46:53] [INFO] Direct speaking: Opened notepad.
+[2025-07-30 15:46:58] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp7cwep9cf.mp3'
+[2025-07-31 04:52:11] [INFO] Silent mode set to OFF
+[2025-07-31 04:52:11] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-07-31 04:52:15] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp9wppmu2s.mp3'
+[2025-07-31 04:52:22] [INFO] Heard: open notepad
+[2025-07-31 04:52:23] [INFO] Direct speaking: Opened notepad.
+[2025-07-31 04:52:27] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpmanx09wd.mp3'
+[2025-07-31 04:52:35] [INFO] Heard: close notepad
+[2025-07-31 04:52:36] [INFO] Direct speaking: Closed notepad.
+[2025-07-31 04:52:40] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpgu_3sti2.mp3'
+[2025-07-31 04:52:44] [INFO] Heard: beatbox
+[2025-07-31 04:52:44] [INFO] Direct speaking: Sorry, I didn't understand. Say help to know what you can do.
+[2025-07-31 04:52:51] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp8oa241fj.mp3'
+[2025-07-31 04:52:54] [INFO] Heard: input box
+[2025-07-31 04:52:54] [INFO] Direct speaking: I am here.
+[2025-07-31 04:52:57] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpdf55diyi.mp3'
+[2025-07-31 04:53:10] [INFO] Heard: input box
+[2025-07-31 04:53:10] [INFO] Direct speaking: I am here.
+[2025-07-31 04:53:14] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpn0rjhlov.mp3'
+[2025-07-31 04:53:31] [INFO] Silent mode set to OFF
+[2025-07-31 04:53:31] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-07-31 04:53:36] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp2co24w34.mp3'
+[2025-07-31 04:53:40] [INFO] Heard: open notepad
+[2025-07-31 04:53:40] [INFO] Direct speaking: Opened notepad.
+[2025-07-31 04:53:44] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp_b08b202.mp3'
+[2025-07-31 04:54:39] [INFO] Heard: close note
+[2025-07-31 04:54:40] [INFO] Direct speaking: Closed note.
+[2025-07-31 04:54:43] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpackwp4gc.mp3'
+[2025-07-31 04:54:53] [INFO] Direct speaking: Silent mode on
+[2025-07-31 04:54:53] [INFO] Silent mode skipped: Silent mode on
+[2025-07-31 04:54:53] [INFO] Silent mode toggled to ON
+[2025-07-31 04:54:59] [INFO] Heard: open notepad
+[2025-07-31 04:54:59] [INFO] Direct speaking: Opened notepad.
+[2025-07-31 04:54:59] [INFO] Silent mode skipped: Opened notepad.
+[2025-07-31 04:55:11] [INFO] Heard: close notepad
+[2025-07-31 04:55:11] [INFO] Direct speaking: Closed notepad.
+[2025-07-31 04:55:11] [INFO] Silent mode skipped: Closed notepad.
+[2025-07-31 04:55:16] [INFO] Heard: search animals
+[2025-07-31 04:55:16] [INFO] Direct speaking: Searching for animals.
+[2025-07-31 04:55:16] [INFO] Silent mode skipped: Searching for animals.
+[2025-07-31 04:56:47] [INFO] Heard: open notepad
+[2025-07-31 04:56:47] [INFO] Direct speaking: Opened notepad.
+[2025-07-31 04:56:47] [INFO] Silent mode skipped: Opened notepad.
+[2025-07-31 04:57:04] [INFO] Heard: open
+[2025-07-31 04:57:04] [INFO] Direct speaking: Say the name of the app after open.
+[2025-07-31 04:57:04] [INFO] Silent mode skipped: Say the name of the app after open.
+[2025-07-31 04:57:13] [INFO] Heard: open powershell
+[2025-07-31 04:57:13] [INFO] Direct speaking: Opened powershell.
+[2025-07-31 04:57:13] [INFO] Silent mode skipped: Opened powershell.
+[2025-07-31 04:57:22] [INFO] Heard: open powershell
+[2025-07-31 04:57:22] [INFO] Direct speaking: Opened powershell.
+[2025-07-31 04:57:22] [INFO] Silent mode skipped: Opened powershell.
+[2025-07-31 04:57:44] [INFO] Heard: firefox
+[2025-07-31 04:57:44] [INFO] Direct speaking: Sorry, I didn't understand. Say help to know what you can do.
+[2025-07-31 04:57:44] [INFO] Silent mode skipped: Sorry, I didn't understand. Say help to know what you can do.
+[2025-07-31 04:58:01] [INFO] Heard: what time is it
+[2025-07-31 04:58:01] [INFO] Direct speaking: Sorry, I didn't understand. Say help to know what you can do.
+[2025-07-31 04:58:01] [INFO] Silent mode skipped: Sorry, I didn't understand. Say help to know what you can do.
+[2025-07-31 04:58:10] [INFO] Heard: search
+[2025-07-31 04:58:10] [INFO] Direct speaking: Say search followed by your query.
+[2025-07-31 04:58:10] [INFO] Silent mode skipped: Say search followed by your query.
+[2025-07-31 04:58:12] [INFO] Heard: what is it
+[2025-07-31 04:58:12] [INFO] Direct speaking: Sorry, I didn't understand. Say help to know what you can do.
+[2025-07-31 04:58:12] [INFO] Silent mode skipped: Sorry, I didn't understand. Say help to know what you can do.
+[2025-07-31 04:58:43] [INFO] Heard: search what time is it
+[2025-07-31 04:58:43] [INFO] Direct speaking: Searching for what time is it.
+[2025-07-31 04:58:43] [INFO] Silent mode skipped: Searching for what time is it.
+[2025-07-31 04:59:06] [INFO] Heard: search best movie of all times hollywood
+[2025-07-31 04:59:06] [INFO] Direct speaking: Searching for best movie of all times hollywood.
+[2025-07-31 04:59:06] [INFO] Silent mode skipped: Searching for best movie of all times hollywood.
+[2025-07-31 04:59:32] [INFO] Heard: bye-bye
+[2025-07-31 04:59:32] [INFO] Direct speaking: Goodbye! Have a productive day!.
+[2025-07-31 04:59:32] [INFO] Silent mode skipped: Goodbye! Have a productive day!.
+[2025-07-31 05:00:37] [INFO] Silent mode set to OFF
+[2025-07-31 05:00:37] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-07-31 05:00:41] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpihs0bh2b.mp3'
+[2025-07-31 05:01:14] [INFO] Heard: open note
+[2025-07-31 05:01:14] [INFO] Direct speaking: Could not open note.
+[2025-07-31 05:01:18] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpw9aakatc.mp3'
+[2025-07-31 05:01:22] [INFO] Heard: open notepad
+[2025-07-31 05:01:22] [INFO] Direct speaking: Opened notepad.
+[2025-07-31 05:01:25] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmphsydp_x1.mp3'
+[2025-07-31 05:01:33] [INFO] Heard: does notepad
+[2025-07-31 05:01:33] [INFO] Direct speaking: Sorry, I didn't understand. Say help to know what you can do.
+[2025-07-31 05:01:40] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpic2kgn3i.mp3'
+[2025-07-31 05:01:45] [INFO] Heard: open notepad
+[2025-07-31 05:01:45] [INFO] Direct speaking: Opened notepad.
+[2025-07-31 05:01:49] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpa94net3q.mp3'
+[2025-07-31 05:01:50] [INFO] Heard: notepad
+[2025-07-31 05:01:50] [INFO] Direct speaking: Sorry, I didn't understand. Say help to know what you can do.
+[2025-07-31 05:01:58] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmplb77icb6.mp3'
+[2025-07-31 05:02:01] [INFO] Heard: close note
+[2025-07-31 05:02:02] [INFO] Direct speaking: Closed note.
+[2025-07-31 05:02:05] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp5yy9vqed.mp3'
+[2025-07-31 05:02:17] [INFO] Heard: bye
+[2025-07-31 05:02:17] [INFO] Direct speaking: Goodbye! Have a productive day!.
+[2025-07-31 05:02:23] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp85o250uv.mp3'
+[2025-07-31 05:05:59] [INFO] Silent mode set to OFF
+[2025-07-31 05:06:00] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-07-31 05:06:37] [INFO] Silent mode set to OFF
+[2025-07-31 05:06:37] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-07-31 05:06:42] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpjnas3d71.mp3'
+[2025-07-31 05:06:59] [INFO] Silent mode set to OFF
+[2025-07-31 05:06:59] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-07-31 05:07:03] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp460pwba2.mp3'
+[2025-07-31 05:07:37] [INFO] Silent mode set to OFF
+[2025-07-31 05:07:37] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-07-31 05:07:41] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpieqc1r6e.mp3'
+[2025-07-31 05:07:46] [INFO] Heard: open notepad
+[2025-07-31 05:07:46] [INFO] Direct speaking: Opened notepad.
+[2025-07-31 05:07:50] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp_t9ap89n.mp3'
+[2025-07-31 05:07:57] [INFO] Heard: open notepad
+[2025-07-31 05:07:58] [INFO] Direct speaking: Opened notepad.
+[2025-07-31 05:08:02] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpp3a8cg1k.mp3'
+[2025-07-31 05:08:09] [INFO] Heard: dictate note
+[2025-07-31 05:08:09] [INFO] Direct speaking: Start dictating now.
+[2025-07-31 05:08:13] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpt4d20__e.mp3'
+[2025-07-31 05:08:13] [INFO] Direct speaking: I'm listening...
+[2025-07-31 05:08:17] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpsz16v0ws.mp3'
+[2025-07-31 05:08:17] [INFO] Listening from microphone...
+[2025-07-31 05:08:23] [INFO] Heard: what time is
+[2025-07-31 05:08:23] [INFO] Note saved to: C:\Users\imwyn\note_20250731050823.txt with content: what time is
+[2025-07-31 05:08:23] [INFO] Direct speaking: Note saved.
+[2025-07-31 05:08:26] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp1gqg_oy3.mp3'
+[2025-07-31 05:08:26] [INFO] Heard: what time
+[2025-07-31 05:08:26] [INFO] Direct speaking: Sorry, I didn't understand. Say help to know what you can do.
+[2025-07-31 05:08:34] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpunwx9ns7.mp3'
+[2025-07-31 05:12:39] [INFO] Silent mode set to OFF
+[2025-07-31 05:12:39] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-07-31 05:13:08] [INFO] Silent mode set to OFF
+[2025-07-31 05:13:08] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-07-31 05:14:23] [INFO] Silent mode set to OFF
+[2025-07-31 05:14:23] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-07-31 05:14:27] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp4y10bqge.mp3'
+[2025-07-31 05:14:36] [INFO] Heard: bye-bye
+[2025-07-31 05:14:36] [INFO] Direct speaking: Goodbye! Have a productive day!.
+[2025-07-31 05:14:42] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp95ogiz88.mp3'
+[2025-07-31 05:15:03] [INFO] Silent mode set to OFF
+[2025-07-31 05:15:03] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-07-31 05:15:07] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpltplz0uh.mp3'
+[2025-07-31 05:16:16] [INFO] Silent mode set to OFF
+[2025-07-31 05:16:16] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-07-31 05:16:20] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpx8y12_z0.mp3'
+[2025-07-31 05:16:28] [INFO] Heard: notepad
+[2025-07-31 05:16:28] [INFO] Direct speaking: Sorry, I didn't understand. Say help to know what you can do.
+[2025-07-31 05:16:28] [INFO] Heard: stupid
+[2025-07-31 05:16:28] [INFO] Direct speaking: Sorry, I didn't understand. Say help to know what you can do.
+[2025-07-31 05:16:36] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp51w40aoa.mp3'
+[2025-07-31 05:16:36] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpczqd9ss4.mp3'
+[2025-07-31 05:16:42] [INFO] Heard: bye-bye
+[2025-07-31 05:16:42] [INFO] Direct speaking: Goodbye! Have a productive day!.
+[2025-07-31 05:16:42] [INFO] Heard: bye-bye
+[2025-07-31 05:16:42] [INFO] Direct speaking: Goodbye! Have a productive day!.
+[2025-07-31 05:16:48] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp1vm1ite7.mp3'
+[2025-07-31 05:16:48] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpsw9njoqu.mp3'
+[2025-07-31 05:17:04] [INFO] Silent mode set to OFF
+[2025-07-31 05:17:04] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-07-31 05:17:08] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpmixejf7w.mp3'
+[2025-07-31 05:17:12] [INFO] Heard: open notepad
+[2025-07-31 05:17:12] [INFO] Direct speaking: Opened notepad.
+[2025-07-31 05:17:16] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmppz4_8xsl.mp3'
+[2025-07-31 05:17:32] [INFO] Heard: close notepad
+[2025-07-31 05:17:32] [INFO] Direct speaking: Closed notepad.
+[2025-07-31 05:17:36] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpboa_o9tn.mp3'
+[2025-07-31 05:17:38] [INFO] Heard: input box
+[2025-07-31 05:17:38] [INFO] Direct speaking: I am here.
+[2025-07-31 05:17:42] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpsefbocfu.mp3'
+[2025-07-31 05:17:53] [INFO] User typed command: help
+[2025-07-31 05:17:53] [INFO] Heard: help
+[2025-07-31 05:17:53] [INFO] Direct speaking: You can say: input box, list files, create folder, delete, rename, read file, open, close, search, dictate note, remind me, what window is active, or say quit to exit.
+[2025-07-31 05:18:08] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmppz4x_cpc.mp3'
+[2025-07-31 05:18:09] [INFO] Heard: input box
+[2025-07-31 05:18:09] [INFO] Direct speaking: I am here.
+[2025-07-31 05:18:13] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp11ygbft1.mp3'
+[2025-07-31 05:18:13] [INFO] User typed command: help
+[2025-07-31 05:18:13] [INFO] Heard: help
+[2025-07-31 05:18:13] [INFO] Direct speaking: You can say: input box, list files, create folder, delete, rename, read file, open, close, search, dictate note, remind me, what window is active, or say quit to exit.
+[2025-07-31 05:18:28] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpmflok74e.mp3'
+[2025-07-31 05:18:28] [INFO] Heard: input box
+[2025-07-31 05:18:28] [INFO] Direct speaking: I am here.
+[2025-07-31 05:18:32] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpmzz2haxh.mp3'
+[2025-07-31 05:18:44] [INFO] User typed command: help
+[2025-07-31 05:18:44] [INFO] Heard: help
+[2025-07-31 05:18:44] [INFO] Direct speaking: You can say: input box, list files, create folder, delete, rename, read file, open, close, search, dictate note, remind me, what window is active, or say quit to exit.
+[2025-07-31 05:19:00] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpuxa1b10w.mp3'
+[2025-07-31 05:19:03] [INFO] Heard: what windows active
+[2025-07-31 05:19:03] [INFO] Direct speaking: Sorry, I didn't understand. Say help to know what you can do.
+[2025-07-31 05:19:11] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpve9w48_s.mp3'
+[2025-07-31 05:19:14] [INFO] Heard: what does active
+[2025-07-31 05:19:14] [INFO] Direct speaking: Sorry, I didn't understand. Say help to know what you can do.
+[2025-07-31 05:19:21] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp7oskpxtd.mp3'
+[2025-07-31 05:19:26] [INFO] Heard: what window is active
+[2025-07-31 05:19:26] [INFO] Direct speaking: The active window is: _SoftwareUpdateNotificationService_Window.
+[2025-07-31 05:19:33] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpm8x8jutx.mp3'
+[2025-07-31 05:19:33] [INFO] Described active window: _SoftwareUpdateNotificationService_Window
+[2025-07-31 05:19:52] [INFO] Heard: what windows active
+[2025-07-31 05:19:52] [INFO] Direct speaking: Sorry, I didn't understand. Say help to know what you can do.
+[2025-07-31 05:19:59] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp64_95dnd.mp3'
+[2025-07-31 05:20:07] [INFO] Heard: what window is active
+[2025-07-31 05:20:07] [INFO] Direct speaking: The active window is: This PC - File Explorer.
+[2025-07-31 05:20:13] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpkw0v_88o.mp3'
+[2025-07-31 05:20:13] [INFO] Described active window: This PC - File Explorer
+[2025-07-31 05:20:25] [INFO] Heard: projector
+[2025-07-31 05:20:25] [INFO] Direct speaking: Sorry, I didn't understand. Say help to know what you can do.
+[2025-07-31 05:20:33] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp3xoogh7t.mp3'
+[2025-07-31 05:20:36] [INFO] Heard: what window
+[2025-07-31 05:20:36] [INFO] Direct speaking: Sorry, I didn't understand. Say help to know what you can do.
+[2025-07-31 05:20:43] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpw20ke1p4.mp3'
+[2025-07-31 05:20:46] [INFO] Heard: what window is
+[2025-07-31 05:20:46] [INFO] Direct speaking: Sorry, I didn't understand. Say help to know what you can do.
+[2025-07-31 05:20:54] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpnle_npzo.mp3'
+[2025-07-31 05:20:57] [INFO] Heard: what window is active
+[2025-07-31 05:20:57] [INFO] Direct speaking: The active window is: _DC - File Explorer.
+[2025-07-31 05:21:03] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpq89dqtxo.mp3'
+[2025-07-31 05:21:03] [INFO] Described active window: _DC - File Explorer
+[2025-07-31 05:21:17] [INFO] Heard: what window is active
+[2025-07-31 05:21:17] [INFO] Direct speaking: The active window is: The Dark Knight Rises (2012) - File Explorer.
+[2025-07-31 05:21:25] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpmt1wfz1a.mp3'
+[2025-07-31 05:21:25] [INFO] Described active window: The Dark Knight Rises (2012) - File Explorer
+[2025-07-31 05:21:45] [INFO] Heard: what window
+[2025-07-31 05:21:45] [INFO] Direct speaking: Sorry, I didn't understand. Say help to know what you can do.
+[2025-07-31 05:21:53] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp0tvtinsr.mp3'
+[2025-07-31 05:21:55] [INFO] Heard: what window is
+[2025-07-31 05:21:55] [INFO] Direct speaking: Sorry, I didn't understand. Say help to know what you can do.
+[2025-07-31 05:22:02] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpssn89qyd.mp3'
+[2025-07-31 05:22:05] [INFO] Heard: what window is
+[2025-07-31 05:22:05] [INFO] Direct speaking: Sorry, I didn't understand. Say help to know what you can do.
+[2025-07-31 05:22:12] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp3mekvxxo.mp3'
+[2025-07-31 05:22:19] [INFO] Heard: what window is active
+[2025-07-31 05:22:19] [INFO] Direct speaking: The active window is: Spotify Free.
+[2025-07-31 05:22:25] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpgm90u_lh.mp3'
+[2025-07-31 05:22:25] [INFO] Described active window: Spotify Free
+[2025-07-31 05:23:02] [INFO] Heard: input box
+[2025-07-31 05:23:02] [INFO] Direct speaking: I am here.
+[2025-07-31 05:23:06] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpvklrusnr.mp3'
+[2025-07-31 05:23:07] [INFO] User typed command: help
+[2025-07-31 05:23:07] [INFO] Heard: help
+[2025-07-31 05:23:07] [INFO] Direct speaking: You can say: input box, list files, create folder, delete, rename, read file, open, close, search, dictate note, remind me, what window is active, or say quit to exit.
+[2025-07-31 05:23:22] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpvw1_c4ah.mp3'
+[2025-07-31 05:23:35] [INFO] Silent mode set to OFF
+[2025-07-31 05:23:35] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-07-31 05:23:39] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpq9lff276.mp3'
+[2025-07-31 05:23:44] [INFO] Heard: bye-bye
+[2025-07-31 05:23:44] [INFO] Direct speaking: Goodbye! Have a productive day!.
+[2025-07-31 05:23:49] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp3v1_p6ny.mp3'
+[2025-07-31 05:24:08] [INFO] Silent mode set to OFF
+[2025-07-31 05:24:08] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-07-31 05:24:12] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpy657to68.mp3'
+[2025-07-31 05:24:32] [INFO] Heard: open
+[2025-07-31 05:24:32] [INFO] Direct speaking: Say the name of the app after open.
+[2025-07-31 05:24:32] [INFO] Heard: open note
+[2025-07-31 05:24:32] [INFO] Direct speaking: Could not open note.
+[2025-07-31 05:24:36] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpcbwhh94r.mp3'
+[2025-07-31 05:24:37] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpb7wu8nmg.mp3'
+[2025-07-31 05:24:42] [INFO] Heard: bye-bye
+[2025-07-31 05:24:42] [INFO] Direct speaking: Goodbye! Have a productive day!.
+[2025-07-31 05:24:42] [INFO] Heard: bye-bye
+[2025-07-31 05:24:42] [INFO] Direct speaking: Goodbye! Have a productive day!.
+[2025-07-31 05:24:48] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpbozu10xg.mp3'
+[2025-07-31 05:24:48] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpzylslr7n.mp3'
+[2025-07-31 05:24:56] [INFO] Silent mode set to OFF
+[2025-07-31 05:24:56] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-07-31 05:25:01] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpvxss7veq.mp3'
+[2025-07-31 05:25:28] [INFO] User typed command: open notepad
+[2025-07-31 05:25:28] [INFO] Heard: open notepad
+[2025-07-31 05:25:28] [INFO] Direct speaking: Opened notepad.
+[2025-07-31 05:27:02] [INFO] Heard: open note
+[2025-07-31 05:27:02] [INFO] Direct speaking: Could not open note.
+[2025-07-31 05:27:02] [INFO] Silent mode skipped: Could not open note.
+[2025-07-31 05:27:10] [INFO] Heard: open notepad
+[2025-07-31 05:27:10] [INFO] Direct speaking: Opened notepad.
+[2025-07-31 05:27:10] [INFO] Silent mode skipped: Opened notepad.
+[2025-07-31 05:27:36] [INFO] Heard: open notepad
+[2025-07-31 05:27:36] [INFO] Direct speaking: Opened notepad.
+[2025-07-31 05:27:36] [INFO] Silent mode skipped: Opened notepad.
+[2025-07-31 05:27:51] [INFO] Heard: open notepad
+[2025-07-31 05:27:52] [INFO] Direct speaking: Opened notepad.
+[2025-07-31 05:27:52] [INFO] Silent mode skipped: Opened notepad.
+[2025-07-31 05:28:02] [INFO] Heard: open notepad
+[2025-07-31 05:28:02] [INFO] Direct speaking: Opened notepad.
+[2025-07-31 05:28:02] [INFO] Silent mode skipped: Opened notepad.
+[2025-07-31 05:28:37] [INFO] Heard: close notepad
+[2025-07-31 05:28:38] [INFO] Direct speaking: Closed notepad.
+[2025-07-31 05:28:38] [INFO] Silent mode skipped: Closed notepad.
+[2025-07-31 05:28:46] [INFO] Heard: search what i visit
+[2025-07-31 05:28:46] [INFO] Direct speaking: Searching for what i visit.
+[2025-07-31 05:28:46] [INFO] Silent mode skipped: Searching for what i visit.
+[2025-07-31 05:29:16] [INFO] Silent mode set to OFF
+[2025-07-31 05:29:16] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-07-31 05:29:20] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpng7_pbxf.mp3'
+[2025-07-31 05:29:55] [INFO] User typed command: open notepad
+[2025-07-31 05:29:55] [INFO] Heard: open notepad
+[2025-07-31 05:29:55] [INFO] Direct speaking: Opened notepad.
+[2025-07-31 05:29:59] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp15ksnlfb.mp3'
+[2025-07-31 05:30:30] [INFO] User typed command: this pc
+[2025-07-31 05:30:30] [INFO] Heard: this pc
+[2025-07-31 05:30:30] [INFO] Direct speaking: Sorry, I didn't understand. Say help to know what you can do.
+[2025-07-31 05:30:37] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp3libt021.mp3'
+[2025-07-31 05:34:32] [INFO] Silent mode set to OFF
+[2025-07-31 05:34:32] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-07-31 05:34:36] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp27mg9ui2.mp3'
+[2025-07-31 05:34:52] [INFO] Heard: open notepad
+[2025-07-31 05:34:52] [INFO] Heard: open notepad
+[2025-07-31 05:34:52] [INFO] Direct speaking: Opened notepad.
+[2025-07-31 05:34:52] [INFO] Silent mode skipped: Opened notepad.
+[2025-07-31 05:34:52] [INFO] Heard: open notepad
+[2025-07-31 05:34:52] [INFO] Direct speaking: Opened notepad.
+[2025-07-31 05:34:56] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpn8r86nvh.mp3'
+[2025-07-31 05:35:05] [INFO] Heard: bye-bye
+[2025-07-31 05:35:05] [INFO] Direct speaking: Goodbye! Have a productive day!.
+[2025-07-31 05:35:05] [INFO] Heard: bye-bye
+[2025-07-31 05:35:05] [INFO] Direct speaking: Goodbye! Have a productive day!.
+[2025-07-31 05:35:05] [INFO] Silent mode skipped: Goodbye! Have a productive day!.
+[2025-07-31 05:35:05] [INFO] Heard: bye-bye
+[2025-07-31 05:35:05] [INFO] Direct speaking: Goodbye! Have a productive day!.
+[2025-07-31 05:35:10] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpu6e7g0dx.mp3'
+[2025-07-31 05:35:10] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp91sqo209.mp3'
+[2025-07-31 05:37:26] [INFO] Silent mode set to OFF
+[2025-07-31 05:37:26] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-07-31 05:37:30] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpfxcktm8e.mp3'
+[2025-07-31 05:38:29] [INFO] Heard: open notepad
+[2025-07-31 05:38:29] [INFO] Direct speaking: Opened notepad.
+[2025-07-31 05:38:33] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpwwn739cz.mp3'
+[2025-07-31 05:38:35] [INFO] Heard: close notepad
+[2025-07-31 05:38:36] [INFO] Direct speaking: Closed notepad.
+[2025-07-31 05:38:40] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpxyzrwc5r.mp3'
+[2025-07-31 07:24:20] [INFO] Silent mode set to OFF
+[2025-07-31 07:24:21] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-07-31 07:24:25] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp_omqbnkb.mp3'
+[2025-07-31 07:29:03] [INFO] Silent mode set to OFF
+[2025-07-31 07:29:03] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-07-31 07:29:08] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpqxh8x546.mp3'
+[2025-07-31 07:29:24] [INFO] User typed command: exit
+[2025-07-31 07:29:24] [INFO] Heard: exit
+[2025-07-31 07:29:24] [INFO] Direct speaking: Goodbye! Have a productive day!.
+[2025-07-31 07:29:29] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpfqn1_gzl.mp3'
+[2025-07-31 07:32:17] [INFO] Silent mode set to OFF
+[2025-07-31 07:32:17] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-07-31 07:32:22] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp1l06vn75.mp3'
+[2025-07-31 07:32:27] [INFO] User typed command: exit
+[2025-07-31 07:32:27] [INFO] Heard: exit
+[2025-07-31 07:32:27] [INFO] Direct speaking: Goodbye! Have a productive day!.
+[2025-07-31 07:32:33] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmphssz_d21.mp3'
+[2025-07-31 07:32:41] [INFO] Silent mode set to OFF
+[2025-07-31 07:32:41] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-07-31 07:32:45] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpsz7_qe52.mp3'
+[2025-07-31 07:32:51] [INFO] User typed command: exit
+[2025-07-31 07:32:51] [INFO] Heard: exit
+[2025-07-31 07:32:51] [INFO] Direct speaking: Goodbye! Have a productive day!.
+[2025-07-31 07:32:56] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpoubjuopg.mp3'
+[2025-07-31 07:33:21] [INFO] Silent mode set to OFF
+[2025-07-31 07:33:21] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-07-31 07:33:25] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpu0p9da3c.mp3'
+[2025-07-31 07:33:29] [INFO] Direct speaking: Silent mode on
+[2025-07-31 07:33:29] [INFO] Silent mode skipped: Silent mode on
+[2025-07-31 07:33:29] [INFO] Silent mode toggled to ON
+[2025-07-31 07:33:36] [INFO] User typed command: open notepad
+[2025-07-31 07:33:36] [INFO] Heard: open notepad
+[2025-07-31 07:33:36] [INFO] Direct speaking: Opened notepad.
+[2025-07-31 07:33:36] [INFO] Silent mode skipped: Opened notepad.
+[2025-07-31 07:33:47] [INFO] User typed command: exit
+[2025-07-31 07:33:47] [INFO] Heard: exit
+[2025-07-31 07:33:47] [INFO] Direct speaking: Goodbye! Have a productive day!.
+[2025-07-31 07:33:47] [INFO] Silent mode skipped: Goodbye! Have a productive day!.
+[2025-07-31 07:34:03] [INFO] Silent mode set to OFF
+[2025-07-31 07:34:03] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-07-31 07:34:07] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpij1mb204.mp3'
+[2025-07-31 07:34:31] [INFO] User typed command: exit
+[2025-07-31 07:34:31] [INFO] Heard: exit
+[2025-07-31 07:34:31] [INFO] Direct speaking: Goodbye! Have a productive day!.
+[2025-07-31 07:34:36] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp0b7rzvdj.mp3'
+[2025-07-31 07:35:05] [INFO] Silent mode set to OFF
+[2025-07-31 07:35:05] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-07-31 07:35:10] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp2ob_unri.mp3'
+[2025-07-31 07:35:19] [INFO] Direct speaking: Silent mode on
+[2025-07-31 07:35:19] [INFO] Silent mode skipped: Silent mode on
+[2025-07-31 07:35:19] [INFO] Silent mode toggled to ON
+[2025-07-31 07:35:25] [INFO] User typed command: open notepad
+[2025-07-31 07:35:25] [INFO] Heard: open notepad
+[2025-07-31 07:35:25] [INFO] Direct speaking: Opened notepad.
+[2025-07-31 07:35:25] [INFO] Silent mode skipped: Opened notepad.
+[2025-07-31 07:35:43] [INFO] User typed command: exit
+[2025-07-31 07:35:43] [INFO] Heard: exit
+[2025-07-31 07:35:43] [INFO] Direct speaking: Goodbye! Have a productive day!.
+[2025-07-31 07:35:43] [INFO] Silent mode skipped: Goodbye! Have a productive day!.
+[2025-07-31 07:36:46] [INFO] Silent mode set to OFF
+[2025-07-31 07:36:46] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-07-31 07:36:51] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmphci8idxd.mp3'
+[2025-07-31 07:36:53] [INFO] Direct speaking: Silent mode on
+[2025-07-31 07:36:53] [INFO] Silent mode skipped: Silent mode on
+[2025-07-31 07:36:53] [INFO] Silent mode toggled to ON
+[2025-07-31 07:37:19] [INFO] User typed command: open notepad
+[2025-07-31 07:37:19] [INFO] Heard: open notepad
+[2025-07-31 07:37:19] [INFO] Direct speaking: Opened notepad.
+[2025-07-31 07:37:19] [INFO] Silent mode skipped: Opened notepad.
+[2025-07-31 07:37:38] [INFO] User typed command: exit
+[2025-07-31 07:37:38] [INFO] Heard: exit
+[2025-07-31 07:37:38] [INFO] Silent mode set to OFF
+[2025-07-31 07:37:38] [INFO] Direct speaking: Goodbye! Have a productive day!.
+[2025-07-31 07:37:43] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp0o42eey7.mp3'
+[2025-07-31 07:38:08] [INFO] Silent mode set to OFF
+[2025-07-31 07:38:08] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-07-31 07:38:12] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp_ya8if8d.mp3'
+[2025-07-31 07:38:17] [INFO] User typed command: exit
+[2025-07-31 07:38:17] [INFO] Heard: exit
+[2025-07-31 07:38:17] [INFO] Silent mode set to OFF
+[2025-07-31 07:38:17] [INFO] Direct speaking: Goodbye! Have a productive day!.
+[2025-07-31 07:38:23] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpfyekc1sf.mp3'
+[2025-07-31 07:38:47] [INFO] Silent mode set to OFF
+[2025-07-31 07:38:47] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-07-31 07:38:52] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp0u9mu4z5.mp3'
+[2025-07-31 07:38:57] [INFO] User typed command: exit
+[2025-07-31 07:38:57] [INFO] Heard: exit
+[2025-07-31 07:38:57] [INFO] Silent mode set to OFF
+[2025-07-31 07:38:57] [INFO] Direct speaking: Goodbye! Have a productive day!.
+[2025-07-31 07:39:02] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmptjuh5dev.mp3'
+[2025-07-31 07:39:33] [INFO] Silent mode set to OFF
+[2025-07-31 07:39:33] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-07-31 07:39:37] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpyjbke0nu.mp3'
+[2025-07-31 07:39:45] [INFO] Silent mode set to OFF
+[2025-07-31 07:39:45] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-07-31 07:39:49] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp5llq9r1q.mp3'
+[2025-07-31 07:39:55] [INFO] Silent mode set to OFF
+[2025-07-31 07:39:55] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-07-31 07:39:59] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp9klrlkzy.mp3'
+[2025-07-31 07:40:02] [INFO] User typed command: exit
+[2025-07-31 07:40:02] [INFO] Heard: exit
+[2025-07-31 07:40:02] [INFO] Silent mode set to OFF
+[2025-07-31 07:40:02] [INFO] Direct speaking: Goodbye! Have a productive day!.
+[2025-07-31 07:40:08] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp8p7ci6nd.mp3'
+[2025-07-31 07:40:11] [INFO] User typed command: exit
+[2025-07-31 07:40:11] [INFO] Heard: exit
+[2025-07-31 07:40:11] [INFO] Silent mode set to OFF
+[2025-07-31 07:40:11] [INFO] Direct speaking: Goodbye! Have a productive day!.
+[2025-07-31 07:40:16] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpx_njzyef.mp3'
+[2025-07-31 07:40:19] [INFO] User typed command: exit
+[2025-07-31 07:40:19] [INFO] Heard: exit
+[2025-07-31 07:40:19] [INFO] Silent mode set to OFF
+[2025-07-31 07:40:19] [INFO] Direct speaking: Goodbye! Have a productive day!.
+[2025-07-31 07:40:25] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpdeyjf0vw.mp3'
+[2025-07-31 07:41:45] [INFO] Silent mode set to OFF
+[2025-07-31 07:41:45] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-07-31 07:41:49] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpg2b2oyyi.mp3'
+[2025-07-31 07:42:02] [INFO] User typed command: open notepad
+[2025-07-31 07:42:02] [INFO] Heard: open notepad
+[2025-07-31 07:42:02] [INFO] Direct speaking: Opened notepad.
+[2025-07-31 07:42:06] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpfbyecabf.mp3'
+[2025-07-31 07:43:09] [INFO] User typed command: exit
+[2025-07-31 07:43:09] [INFO] Heard: exit
+[2025-07-31 07:43:09] [INFO] Silent mode set to OFF
+[2025-07-31 07:43:09] [INFO] Direct speaking: Goodbye! Have a productive day!.
+[2025-07-31 07:43:15] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmplj5db6ih.mp3'
+[2025-07-31 12:36:30] [INFO] Silent mode set to OFF
+[2025-07-31 12:36:30] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-07-31 12:36:35] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpf6rhmjg5.mp3'
+[2025-07-31 12:36:39] [INFO] Heard: open notepad
+[2025-07-31 12:36:39] [INFO] Direct speaking: Opened notepad.
+[2025-07-31 12:36:43] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpj06c5jcf.mp3'
+[2025-07-31 12:37:05] [INFO] Heard: bye-bye
+[2025-07-31 12:37:05] [INFO] Silent mode set to OFF
+[2025-07-31 12:37:05] [INFO] Direct speaking: Goodbye! Have a productive day!.
+[2025-07-31 12:37:10] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpsh9s8zc8.mp3'
+[2025-07-31 12:37:22] [INFO] Silent mode set to OFF
+[2025-07-31 12:37:22] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-07-31 12:37:26] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp049qrq8q.mp3'
+[2025-07-31 12:37:44] [INFO] Heard: input box
+[2025-07-31 12:37:44] [INFO] Direct speaking: I am here.
+[2025-07-31 12:37:47] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpm25i7jwt.mp3'
+[2025-07-31 12:38:04] [INFO] User typed command: read file demo.txt
+[2025-07-31 12:38:04] [INFO] Heard: read file demo.txt
+[2025-07-31 12:38:04] [INFO] Direct speaking: demo
+file
+
+[2025-07-31 12:38:10] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp_irlq2lq.mp3'
+[2025-07-31 12:40:26] [INFO] Heard: input box
+[2025-07-31 12:40:26] [INFO] Direct speaking: I am here.
+[2025-07-31 12:40:29] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp4b7msb28.mp3'
+[2025-07-31 12:40:34] [INFO] User typed command: read file demo.txt
+[2025-07-31 12:40:34] [INFO] Heard: read file demo.txt
+[2025-07-31 12:40:34] [INFO] Direct speaking: The article discusses the increasing cases of fatty liver disease among young people, which is leading to a higher risk of liver cancer. The report highlights that factors like a sedentary lifestyle and poor dietary habits contribute to the problem. It suggests that there's a pressing need for aware
+[2025-07-31 12:40:55] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpk_1tvag3.mp3'
+[2025-07-31 12:41:25] [INFO] User typed command: read file demo.txt
+[2025-07-31 12:41:25] [INFO] Heard: read file demo.txt
+[2025-07-31 12:41:25] [INFO] Direct speaking: The article discusses the increasing cases of fatty liver disease among young people, which is leading to a higher risk of liver cancer. The report highlights that factors like a sedentary lifestyle and poor dietary habits contribute to the problem. It suggests that there's a pressing need for aware
+[2025-07-31 12:41:26] [INFO] edge-tts error: Cannot connect to host speech.platform.bing.com:443 ssl:<ssl.SSLContext object at 0x000001F441CF9DD0> [getaddrinfo failed]
+[2025-07-31 12:42:45] [INFO] User typed command: read file demo.txt
+[2025-07-31 12:42:45] [INFO] Heard: read file demo.txt
+[2025-07-31 12:42:45] [INFO] Direct speaking: The article discusses the increasing cases of fatty liver disease among young people, which is leading to a higher risk of liver cancer. The report highlights that factors like a sedentary lifestyle and poor dietary habits contribute to the problem. It suggests that there's a pressing need for aware
+[2025-07-31 12:43:06] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpo58o9mwe.mp3'
+[2025-07-31 12:44:16] [INFO] User typed command: bye
+[2025-07-31 12:44:16] [INFO] Heard: bye
+[2025-07-31 12:44:16] [INFO] Silent mode set to OFF
+[2025-07-31 12:44:16] [INFO] Direct speaking: Goodbye! Have a productive day!.
+[2025-07-31 12:44:22] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp9bdc2wm_.mp3'
+[2025-07-31 12:46:10] [INFO] Silent mode set to OFF
+[2025-07-31 12:46:10] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-07-31 12:46:14] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpdibumxv9.mp3'
+[2025-07-31 12:46:38] [INFO] Heard: open note
+[2025-07-31 12:46:38] [INFO] Direct speaking: Could not open note.
+[2025-07-31 12:46:43] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpf4ifui5l.mp3'
+[2025-07-31 12:47:08] [INFO] Heard: search what time
+[2025-07-31 12:47:08] [INFO] Direct speaking: Searching for what time.
+[2025-07-31 12:47:36] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpa3q4fd7s.mp3'
+[2025-07-31 12:48:11] [INFO] Heard: open notepad
+[2025-07-31 12:48:11] [INFO] Direct speaking: Opened notepad.
+[2025-07-31 12:48:16] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpcu_f0rdr.mp3'
+[2025-07-31 12:48:20] [INFO] Heard: exit notepad
+[2025-07-31 12:48:20] [INFO] Direct speaking: Sorry, I didn't understand. Say help to know what you can do.
+[2025-07-31 12:48:27] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp5dkuqp03.mp3'
+[2025-07-31 12:48:33] [INFO] Heard: close notepad
+[2025-07-31 12:48:34] [INFO] Direct speaking: Closed notepad.
+[2025-07-31 12:48:38] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpntv538bl.mp3'
+[2025-07-31 12:58:03] [INFO] Heard: navigate
+[2025-07-31 12:58:03] [INFO] Direct speaking: Sorry, I didn't understand. Say help to know what you can do.
+[2025-07-31 12:58:12] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpx_cynll7.mp3'
+[2025-07-31 12:58:29] [INFO] Direct speaking: Silent mode on
+[2025-07-31 12:58:29] [INFO] Silent mode skipped: Silent mode on
+[2025-07-31 12:58:29] [INFO] Silent mode toggled to ON
+[2025-07-31 12:58:42] [INFO] Direct speaking: Silent mode off
+[2025-07-31 12:58:46] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpzmb5xfe4.mp3'
+[2025-07-31 12:58:46] [INFO] Silent mode toggled to OFF
+[2025-07-31 12:58:47] [INFO] Direct speaking: Silent mode on
+[2025-07-31 12:58:47] [INFO] Silent mode skipped: Silent mode on
+[2025-07-31 12:58:47] [INFO] Silent mode toggled to ON
+[2025-07-31 12:58:57] [INFO] User typed command: bye
+[2025-07-31 12:58:57] [INFO] Heard: bye
+[2025-07-31 12:58:57] [INFO] Silent mode set to OFF
+[2025-07-31 12:58:57] [INFO] Direct speaking: Goodbye! Have a productive day!.
+[2025-07-31 12:59:03] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp5ccn0ork.mp3'
+[2025-08-02 14:20:14] [INFO] Silent mode set to OFF
+[2025-08-02 14:20:14] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-08-02 14:20:19] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp65ds3y9l.mp3'
+[2025-08-02 14:21:09] [INFO] User typed command: open notepad
+[2025-08-02 14:21:09] [INFO] Heard: open notepad
+[2025-08-02 14:21:09] [INFO] Direct speaking: Opened notepad.
+[2025-08-02 14:21:13] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpz89nltpy.mp3'
+[2025-08-02 14:21:36] [INFO] User typed command: open notepad
+[2025-08-02 14:21:36] [INFO] Heard: open notepad
+[2025-08-02 14:21:36] [INFO] Direct speaking: Opened notepad.
+[2025-08-02 14:21:41] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpmbwt8ttv.mp3'
+[2025-08-02 14:21:46] [INFO] Direct speaking: Silent mode on
+[2025-08-02 14:21:46] [INFO] Silent mode skipped: Silent mode on
+[2025-08-02 14:21:46] [INFO] Silent mode toggled to ON
+[2025-08-02 14:21:55] [INFO] User typed command: open notepad
+[2025-08-02 14:21:55] [INFO] Heard: open notepad
+[2025-08-02 14:21:55] [INFO] Direct speaking: Opened notepad.
+[2025-08-02 14:21:55] [INFO] Silent mode skipped: Opened notepad.
+[2025-08-02 14:22:17] [INFO] Direct speaking: Silent mode off
+[2025-08-02 14:22:22] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpxgwwj30y.mp3'
+[2025-08-02 14:22:22] [INFO] Silent mode toggled to OFF
+[2025-08-02 14:22:32] [INFO] User typed command: bye
+[2025-08-02 14:22:32] [INFO] Heard: bye
+[2025-08-02 14:22:32] [INFO] Silent mode set to OFF
+[2025-08-02 14:22:33] [INFO] Direct speaking: Goodbye! Have a productive day!.
+[2025-08-02 14:22:38] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpjq16f3ro.mp3'
+[2025-08-02 15:00:27] [INFO] Silent mode set to OFF
+[2025-08-02 15:00:27] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-08-02 15:00:31] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpconabcpx.mp3'
+[2025-08-02 15:00:42] [INFO] User typed command: bye
+[2025-08-02 15:00:42] [INFO] Heard: bye
+[2025-08-02 15:00:42] [INFO] Silent mode set to OFF
+[2025-08-02 15:00:42] [INFO] Direct speaking: Goodbye! Have a productive day!.
+[2025-08-02 15:00:48] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpvf2ewjyd.mp3'
+[2025-08-05 14:16:21] [INFO] Silent mode set to OFF
+[2025-08-05 14:16:21] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-08-05 14:16:38] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpmkrgqkqh.mp3'
+[2025-08-05 14:17:34] [INFO] User typed command: open notepad
+[2025-08-05 14:17:34] [INFO] Heard: open notepad
+[2025-08-05 14:17:34] [INFO] Direct speaking: Opened notepad.
+[2025-08-05 14:17:44] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpj8rrv0up.mp3'
+[2025-08-05 14:18:24] [INFO] Silent mode set to OFF
+[2025-08-05 14:18:24] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-08-05 14:18:30] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmprl3x0r94.mp3'
+[2025-08-05 14:18:38] [INFO] Heard: what music
+[2025-08-05 14:18:38] [INFO] Direct speaking: Sorry, I didn't understand. Say help to know what you can do.
+[2025-08-05 14:18:38] [INFO] Direct speaking: Sorry, I didn't understand. Say help to know what you can do.
+[2025-08-05 14:18:48] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpwdj4gny4.mp3'
+[2025-08-05 14:18:48] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp8mmmpgus.mp3'
+[2025-08-05 14:19:00] [INFO] Heard: bye-bye
+[2025-08-05 14:19:00] [INFO] Silent mode set to OFF
+[2025-08-05 14:19:00] [INFO] Direct speaking: Goodbye! Have a productive day!.
+[2025-08-05 14:19:13] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpvd2dfdeo.mp3'
+[2025-08-05 14:19:29] [INFO] User typed command: bye bye
+[2025-08-05 14:19:29] [INFO] Heard: bye bye
+[2025-08-05 14:19:29] [INFO] Direct speaking: Sorry, I didn't understand. Say help to know what you can do.
+[2025-08-05 14:19:40] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpv5k_6c30.mp3'
+[2025-08-05 14:19:46] [INFO] User typed command: bye
+[2025-08-05 14:19:46] [INFO] Heard: bye
+[2025-08-05 14:19:46] [INFO] Silent mode set to OFF
+[2025-08-05 14:19:46] [INFO] Direct speaking: Goodbye! Have a productive day!.
+[2025-08-05 14:19:52] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpbxh22p34.mp3'
+[2025-08-05 14:20:24] [INFO] Silent mode set to OFF
+[2025-08-05 14:20:24] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-08-05 14:20:38] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpmiatvz18.mp3'
+[2025-08-05 14:20:48] [INFO] User typed command: bye
+[2025-08-05 14:20:48] [INFO] Heard: bye
+[2025-08-05 14:20:48] [INFO] Silent mode set to OFF
+[2025-08-05 14:20:48] [INFO] Direct speaking: Goodbye! Have a productive day!.
+[2025-08-05 14:21:02] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpon1gyu8f.mp3'
+[2025-08-20 22:57:56] [INFO] Silent mode set to OFF
+[2025-08-20 22:57:56] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-08-20 22:58:01] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmph_hiusoi.mp3'
+[2025-08-20 22:58:32] [INFO] User typed command: notepad
+[2025-08-20 22:58:32] [INFO] Heard: notepad
+[2025-08-20 22:58:32] [INFO] Direct speaking: Sorry, I didn't understand. Say help to know what you can do.
+[2025-08-20 22:58:40] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpk9c_7o32.mp3'
+[2025-08-20 22:58:47] [INFO] User typed command: start notepad
+[2025-08-20 22:58:47] [INFO] Heard: start notepad
+[2025-08-20 22:58:47] [INFO] Direct speaking: Sorry, I didn't understand. Say help to know what you can do.
+[2025-08-20 22:58:56] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp8df17tbu.mp3'
+[2025-08-20 22:59:08] [INFO] User typed command: open notepad
+[2025-08-20 22:59:08] [INFO] Heard: open notepad
+[2025-08-20 22:59:08] [INFO] Direct speaking: Opened notepad.
+[2025-08-20 22:59:15] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmpappf4v46.mp3'
+[2025-08-20 22:59:36] [INFO] User typed command: bye
+[2025-08-20 22:59:36] [INFO] Heard: bye
+[2025-08-20 22:59:36] [INFO] Silent mode set to OFF
+[2025-08-20 22:59:36] [INFO] Direct speaking: Goodbye! Have a productive day!.
+[2025-08-20 22:59:44] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmp4q9oddk_.mp3'
+[2025-08-20 23:02:51] [INFO] Silent mode set to OFF
+[2025-08-20 23:02:51] [INFO] Direct speaking: Welcome to EchoDesk.
+[2025-08-20 23:02:56] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmppy4r4qme.mp3'
+[2025-08-20 23:03:39] [INFO] User typed command: bye
+[2025-08-20 23:03:39] [INFO] Heard: bye
+[2025-08-20 23:03:39] [INFO] Silent mode set to OFF
+[2025-08-20 23:03:39] [INFO] Direct speaking: Goodbye! Have a productive day!.
+[2025-08-20 23:03:47] [INFO] edge-tts error: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\imwyn\\AppData\\Local\\Temp\\tmppq4et0al.mp3'

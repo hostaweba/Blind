@@ -1,0 +1,92 @@
+
+
+------------Project Structure--------
+
+main.py                 # Starts voice listener & hotkeys
+speech.py               # Voice recognition (Google + Vosk)
+speech_thread.py        # Thread-safe text-to-speech
+macros.py               # Define & run custom macros
+reminders.py            # Reminders and background checker
+screen.py               # Find active window
+logger.py               # Logging
+gui.py                  # Tkinter input box
+utils.py                # Helpers (confirm dialog, etc.)
+requirements.txt        # Dependencies
+
+
+
+# requirements.txt
+
+speechrecognition==3.10.0         # For capturing microphone input and recognizing speech via Google Speech API
+vosk==0.3.45                      # Offline speech recognition fallback (doesn't need internet)
+psutil==5.9.8                     # For listing and terminating running processes by name
+keyboard==0.13.5                  # Global hotkey listener (e.g., Ctrl+Alt+I to open input box)
+pillow==10.3.0                    # Used indirectly if GUI/screenshot features need image handling
+tk                                 # Tkinter, standard Python GUI toolkit (no pip install usually needed; comes with Python)
+requests==2.32.3                  # If reminders or other features need HTTP requests (optional)
+pyttsx3==2.90                     # Text-to-speech engine to speak responses aloud
+
+
+
+pythsx3 is replaced by :
+edge-tts
+→ converts text into a speech audio file (e.g., output.mp3 or output.wav)
+→ works offline (using locally installed voices) or online, and sounds much more natural.
+
+pygame
+→ just plays that generated audio file
+→ it’s lightweight and faster than modules like playsound.
+
+
+------------
+Extra notes:
+------------
+tk is usually bundled with Python (on Linux, sometimes sudo apt install python3-tk).
+
+You might also have local modules like:
+logger.py
+speech_thread.py
+screen.py
+gui.py
+macros.py
+reminders.py
+utils.py
+→ Those don’t go in requirements.txt (since they’re your own code).
+
+pip install -r requirements.txt
+
+
+| Module             | What it handles                           |
+| ------------------ | ----------------------------------------- |
+| `main.py`          | Starts voice & hotkey threads; main logic |
+| `speech.py`        | Voice recognition with Google & Vosk      |
+| `speech_thread.py` | Thread-safe speaking (text-to-speech)     |
+| `logger.py`        | Logging to file or terminal               |
+| `macros.py`        | Save & run custom macro commands          |
+| `gui.py`           | Tkinter input box for typed commands      |
+| `reminders.py`     | Add reminders & check them in background  |
+| `screen.py`        | Describe current active window            |
+| `utils.py`         | Helpers like confirmation dialogs         |
+
+
+
+
+
+| Command                             | What it does                                           |
+| ----------------------------------- | ------------------------------------------------------ |
+| **help**                            | Speak a summary of supported commands                  |
+| **input box**                       | Open a typing box to enter commands manually           |
+| **list files**                      | Lists top 10 files/folders in your home directory      |
+| **create folder foldername**        | Create a new folder inside your home directory         |
+| **delete filename\_or\_foldername** | Delete file or folder (asks for confirmation)          |
+| **rename oldname to newname**       | Rename file or folder                                  |
+| **read file filename**              | Read aloud first 300 characters of the file            |
+| **open appname**                    | Open an application (e.g., *open notepad*)             |
+| **close appname**                   | Close running processes by name (e.g., *close chrome*) |
+| **search your query**               | Search Google in your default browser                  |
+| **dictate note**                    | Speak a note; it saves as a timestamped text file      |
+| **remind me**                       | Add a reminder: it asks *“what”* and *“when”*          |
+| **what window is active**           | Speak out which window is currently active             |
+| **start work save as macro**        | Example macro: saves steps to run together             |
+| **quit / exit / goodbye**           | Exit the assistant                                     |
+
